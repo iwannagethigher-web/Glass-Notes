@@ -6,7 +6,7 @@
 
 Полупрозрачные заметки, управление из трея и форматирование текста — в одном приложении.
 
-[Исходный код](https://github.com/iwannagethigher-web/Glass-Notes) · [Сообщить об ошибке](https://github.com/iwannagethigher-web/Glass-Notes/issues) · [Telegram разработчика](https://t.me/mne_xoJlodno)
+[Скачать Glass Notes 1.0](https://github.com/iwannagethigher-web/Glass-Notes/blob/main/release/GlassNotes-1.0.exe?raw=true) · [Исходный код](https://github.com/iwannagethigher-web/Glass-Notes) · [Сообщить об ошибке](https://github.com/iwannagethigher-web/Glass-Notes/issues)
 
 ![Windows 10+](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows)
 ![.NET Framework 4.8](https://img.shields.io/badge/.NET_Framework-4.8-512BD4)
