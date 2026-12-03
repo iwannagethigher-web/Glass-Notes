@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 10057)
-Total output lines: 674
-
 using System;
 using System.Runtime.InteropServices;
 using System.Windows;
@@ -384,7 +381,12 @@ sealed class GlassMenu : Window {
                 BorderBrush=muted,Background=new SolidColorBrush(swatch.Value),VerticalAlignment=VerticalAlignment.Center};
             DockPanel.SetDock(dot,Dock.Right);line.Children.Add(dot);
         }
-        if (suffix!=null) {var arrow=Label(suffix,muted,19);DockPanel.SetDock(arrow,Dock.Right);line.Children.Add(ar…57 tokens truncated…  }
+        if (suffix!=null) {var arrow=Label(suffix,muted,19);DockPanel.SetDock(arrow,Dock.Right);line.Children.Add(arrow);}
+        line.Children.Add(Label(title,rowInk,compact ? 12.5 : 14));button.Content=line;
+        button.Click+=delegate { if (dismiss) Dismiss(); action(); };
+        rows.Children.Add(button);
+        return button;
+    }
     Button MakeButton(string title,bool hover=true,Brush hoverBrush=null) {
         var button=new Button {Foreground=ink,FontFamily=FontFamily,Height=compact ? 27 : 35,Cursor=Cursors.Hand,
             Background=Brushes.Transparent,BorderThickness=new Thickness(0),HorizontalContentAlignment=HorizontalAlignment.Stretch};
