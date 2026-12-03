@@ -1,22 +1,47 @@
+<div align="center">
+
 # Glass Notes
 
-A lightweight Windows sticky notes application with translucent colors, tray controls, and rich text formatting.
+**Лёгкие стеклянные заметки для Windows.**
 
-## Features
-- Manage notes from the notification area
-- Choose note colors and transparency
-- Format text size, color, bold, and italic
-- Rename, hide, and delete notes
-- Save notes in the Windows user profile
+Полупрозрачные заметки, управление из трея и форматирование текста — в одном приложении.
 
-## Requirements
-Windows 10 or 11 and .NET Framework 4.8.
+[Исходный код](https://github.com/iwannagethigher-web/Glass-Notes) · [Сообщить об ошибке](https://github.com/iwannagethigher-web/Glass-Notes/issues) · [Telegram разработчика](https://t.me/mne_xoJlodno)
 
-## Build
-Open `GlassNotes.csproj` in Visual Studio on Windows and build the project.
+![Windows 10+](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows)
+![.NET Framework 4.8](https://img.shields.io/badge/.NET_Framework-4.8-512BD4)
+![Лицензия MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
-## Developer
-Telegram: [@mne_xoJlodno](https://t.me/mne_xoJlodno)
+</div>
 
-## License
-MIT; see [LICENSE](LICENSE).
+## Возможности
+
+- Создание заметок и управление ими из системного трея
+- Настройка цвета и прозрачности каждой заметки
+- Форматирование выделенного текста или текста, который будет введён дальше
+- Изменение размера и цвета текста, полужирное и курсивное начертание
+- Переименование, скрытие и удаление заметок
+- Автоматическое сохранение заметок в профиле Windows
+- Компактный режим заметки с настройкой размера под себя
+
+## Требования
+
+Windows 10 или 11 и .NET Framework 4.8.
+
+## Сборка из исходного кода
+
+Откройте `GlassNotes.csproj` в Visual Studio на Windows и соберите проект. Приложение использует WPF и Windows Forms.
+
+## Где хранятся заметки
+
+Заметки автоматически сохраняются здесь:
+
+```text
+%LOCALAPPDATA%\GlassNotes\Data\notes.xml
+```
+
+Старый файл `notes.xml`, расположенный рядом с приложением, импортируется при запуске.
+
+## Лицензия
+
+Проект распространяется по лицензии [MIT](LICENSE).
